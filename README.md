@@ -2,7 +2,7 @@
 
 ## 사용법
 
-[Markdown](https://www.google.com/search?q=markdown)과 [pandoc](https://pandoc.org/)으로 장편 소설처럼 비교적 긴 글을 쓸 때 사용할 수 있는 boilerplate입니다. Windows와 Mac OSX에서 사용하실 수 있습니다. 먼저, 아래와 같은 툴이 사전에 설치되어 있어야 합니다. 
+[Markdown](https://www.google.com/search?q=markdown)과 [pandoc](https://pandoc.org/)으로 장편 소설처럼 비교적 긴 글을 쓸 때 사용할 수 있는 boilerplate입니다. Windows와 Mac OSX에서 사용하실 수 있습니다. 로컬 환경을 맞추기 전에 [샘플 챕터로 DOCX·EPUB 빌드 결과를 브라우저에서 먼저 확인](https://socialistic.ai/ko/skill/korean-novel-f90943?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink)해 보실 수도 있습니다. 먼저, 아래와 같은 툴이 사전에 설치되어 있어야 합니다. 
 
 * [pandoc](https://pandoc.org/): 패키지 관리 시스템으로 설치할 경우 예전 버전인 경우가 많습니다. 따라서 [pandoc](https://pandoc.org) 사이트에서 직접 최신 버전을 다운로드하여 설치하기를 권장합니다.
 
